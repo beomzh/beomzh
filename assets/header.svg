@@ -18,7 +18,7 @@
     <path id="hex" d="M0 -42L36.4 -21V21L0 42L-36.4 21V-21Z"/>
   </defs>
   <style>
-    text { font-family: 'Segoe UI', -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+    text { font-family: Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', 'Malgun Gothic', sans-serif; }
     .float { animation: float 6s ease-in-out infinite; }
     .f2 { animation-delay: -1.5s; }
     .f3 { animation-delay: -3s; }
@@ -43,14 +43,14 @@
     <g transform="translate(708 286) scale(0.9)"><rect x="-3" y="0" width="6" height="10" fill="#94a3b8"/><path d="M0 -46L16 -20H8L22 2H-22L-8 -20H-16Z" fill="#5eaaa8"/><path d="M0 -46L9 -31L0 -35L-9 -31Z" fill="#ffffff"/></g><g transform="translate(742 290) scale(0.65)"><rect x="-3" y="0" width="6" height="10" fill="#94a3b8"/><path d="M0 -46L16 -20H8L22 2H-22L-8 -20H-16Z" fill="#5eaaa8"/><path d="M0 -46L9 -31L0 -35L-9 -31Z" fill="#ffffff"/></g><g transform="translate(1122 280) scale(1.0)"><rect x="-3" y="0" width="6" height="10" fill="#94a3b8"/><path d="M0 -46L16 -20H8L22 2H-22L-8 -20H-16Z" fill="#5eaaa8"/><path d="M0 -46L9 -31L0 -35L-9 -31Z" fill="#ffffff"/></g><g transform="translate(1156 288) scale(0.7)"><rect x="-3" y="0" width="6" height="10" fill="#94a3b8"/><path d="M0 -46L16 -20H8L22 2H-22L-8 -20H-16Z" fill="#5eaaa8"/><path d="M0 -46L9 -31L0 -35L-9 -31Z" fill="#ffffff"/></g>
     <path fill="#ffffff" d="M0 314C190 284 380 330 600 308S960 286 1200 312V340H0Z"/>
 
-    <rect x="64" y="52" width="318" height="34" rx="17" fill="#ffffff" fill-opacity="0.8" stroke="#84cc16"/>
-    <text x="223" y="74" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="2" fill="#4d7c0f">CLOUD · PLATFORM ENGINEER</text>
+    <rect x="64" y="46" width="372" height="42" rx="21" fill="#ffffff" fill-opacity="0.8" stroke="#84cc16"/>
+    <text x="250" y="73" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.5" fill="#4d7c0f">CLOUD · PLATFORM ENGINEER</text>
 
     <text x="62" y="162" font-size="64" font-weight="800" fill="#0c4a6e">김재범</text>
-    <text x="276" y="160" font-size="26" fill="#0284c7">Kim Jae Beom</text>
+    <text x="276" y="160" font-size="30" font-weight="500" fill="#0284c7">Kim Jae Beom</text>
     <rect x="64" y="185" width="120" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="64" y="229" font-size="23" font-weight="700" fill="#1e3a5f">Kubernetes · Private Cloud · Legacy-to-Cloud</text>
-    <text x="64" y="262" font-size="18" fill="#475569">레거시를 컨테이너로, 장애는 데이터로 해결합니다</text>
+    <text x="64" y="231" font-size="28" font-weight="700" fill="#1e3a5f">Kubernetes · Private Cloud · Legacy-to-Cloud</text>
+    <text x="64" y="269" font-size="22" fill="#475569">레거시를 컨테이너로, 장애는 데이터로 해결합니다</text>
 
     <path class="flow" fill="none" stroke="#0ea5e9" stroke-width="2" d="M930 148L830 92M930 148L1042 90M930 148L828 222M930 148L1048 218M930 148L930 44"/>
 
@@ -62,7 +62,7 @@
       </g>
     </g>
 
-    <g font-size="15" font-weight="700" fill="#0c4a6e" text-anchor="middle">
+    <g font-size="18" font-weight="700" fill="#0c4a6e" text-anchor="middle">
       <g transform="translate(830 92)"><g class="float "><use href="#hex" fill="#ffffff" stroke="#38bdf8" stroke-width="2.5"/><text y="5">K8s</text></g></g>
       <g transform="translate(1042 90)"><g class="float f2"><use href="#hex" fill="#ffffff" stroke="#38bdf8" stroke-width="2.5"/><text y="5">OCP</text></g></g>
       <g transform="translate(828 222)"><g class="float f3"><use href="#hex" fill="#ffffff" stroke="#38bdf8" stroke-width="2.5"/><text y="5">RKE2</text></g></g>

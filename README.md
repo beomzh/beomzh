@@ -2,7 +2,7 @@
 
 <img src="./assets/header.svg" width="100%" alt="김재범 · Cloud / Platform Engineer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0284C7&center=true&vCenter=true&width=640&height=45&lines=Kubernetes+%26+Container+Platform;Legacy-to-Cloud+Migration;Private+Cloud+Architecture;Always+Building%2C+Always+Learning" alt="Kubernetes, Legacy-to-Cloud Migration, Private Cloud"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&pause=1000&color=0284C7&center=true&vCenter=true&width=640&height=45&lines=Kubernetes+%26+Container+Platform;Legacy-to-Cloud+Migration;Private+Cloud+Architecture;Always+Building%2C+Always+Learning" alt="Kubernetes, Legacy-to-Cloud Migration, Private Cloud"/>
 
 <p>
   <a href="https://portfolio-wine-mu-83.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -20,20 +20,20 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top" align="center">
+    <td width="280" valign="top" align="center">
       <h3>🚀</h3>
       <b>Legacy → Cloud</b><br/><br/>
-      <sub>JBoss / Tomcat 기반 레거시 애플리케이션의 컨테이너화와 이관</sub>
+      JBoss · Tomcat 레거시의<br/>컨테이너화와 이관
     </td>
-    <td width="33%" valign="top" align="center">
+    <td width="280" valign="top" align="center">
       <h3>☸️</h3>
       <b>Container Platform</b><br/><br/>
-      <sub>Kubernetes 기반 플랫폼(OpenShift, RKE2) 설계·구축·운영</sub>
+      OpenShift · RKE2 플랫폼<br/>설계·구축·운영
     </td>
-    <td width="33%" valign="top" align="center">
+    <td width="280" valign="top" align="center">
       <h3>🏢</h3>
       <b>Private Cloud</b><br/><br/>
-      <sub>On-Prem · 폐쇄망 환경의 플랫폼 설계와 운영</sub>
+      On-Prem · 폐쇄망 환경의<br/>플랫폼 설계와 운영
     </td>
   </tr>
 </table>

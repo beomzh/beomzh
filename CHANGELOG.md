@@ -12,6 +12,7 @@
 
 ### Changed
 - **구성과 배색**: 강점 카드, 분야별 기술 스택 표, 밝은 색의 GitHub 통계로 바꿨습니다. — 관련 파일: `README.md`
+- **글꼴과 글자 크기**: 작게 보이던 강점 카드 설명과 상단 배너 글자를 키우고, 타이핑 문구를 고정폭 글꼴에서 산세리프로 바꿨습니다. — 관련 파일: `README.md`, `assets/`
 
 ### Removed
 - **Project Experience**: README에 있던 프로젝트 목록을 삭제했습니다. 같은 내용은 [포트폴리오](https://portfolio-wine-mu-83.vercel.app/projects)에서 볼 수 있습니다.

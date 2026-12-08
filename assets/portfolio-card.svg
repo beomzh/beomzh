@@ -11,7 +11,7 @@
     <clipPath id="frame"><rect x="3" y="3" width="1194" height="184" rx="20"/></clipPath>
   </defs>
   <style>
-    text { font-family: 'Segoe UI', -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+    text { font-family: Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', 'Malgun Gothic', sans-serif; }
     .arrow { animation: nudge 1.4s ease-in-out infinite; }
     @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(7px); } }
     .snow { animation-name: fall; animation-timing-function: linear; animation-iteration-count: infinite; }
